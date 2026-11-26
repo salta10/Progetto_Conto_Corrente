@@ -28,13 +28,186 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.listBox1 = new System.Windows.Forms.ListBox();
+            this.listBox2 = new System.Windows.Forms.ListBox();
+            this.listBox3 = new System.Windows.Forms.ListBox();
+            this.lbl_n1 = new System.Windows.Forms.Label();
+            this.lbl_n2 = new System.Windows.Forms.Label();
+            this.lbl_n3 = new System.Windows.Forms.Label();
+            this.btn_n1 = new System.Windows.Forms.Button();
+            this.btn_n2 = new System.Windows.Forms.Button();
+            this.btn_n3 = new System.Windows.Forms.Button();
+            this.btn_n4 = new System.Windows.Forms.Button();
+            this.btn_n5 = new System.Windows.Forms.Button();
+            this.btn_n6 = new System.Windows.Forms.Button();
+            this.listBox4 = new System.Windows.Forms.ListBox();
+            this.SuspendLayout();
+            // 
+            // listBox1
+            // 
+            this.listBox1.FormattingEnabled = true;
+            this.listBox1.Location = new System.Drawing.Point(12, 39);
+            this.listBox1.Name = "listBox1";
+            this.listBox1.Size = new System.Drawing.Size(120, 95);
+            this.listBox1.TabIndex = 0;
+            // 
+            // listBox2
+            // 
+            this.listBox2.FormattingEnabled = true;
+            this.listBox2.Location = new System.Drawing.Point(199, 39);
+            this.listBox2.Name = "listBox2";
+            this.listBox2.Size = new System.Drawing.Size(120, 95);
+            this.listBox2.TabIndex = 1;
+            // 
+            // listBox3
+            // 
+            this.listBox3.FormattingEnabled = true;
+            this.listBox3.Location = new System.Drawing.Point(384, 39);
+            this.listBox3.Name = "listBox3";
+            this.listBox3.Size = new System.Drawing.Size(120, 95);
+            this.listBox3.TabIndex = 2;
+            // 
+            // lbl_n1
+            // 
+            this.lbl_n1.AutoSize = true;
+            this.lbl_n1.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_n1.Location = new System.Drawing.Point(37, 9);
+            this.lbl_n1.Name = "lbl_n1";
+            this.lbl_n1.Size = new System.Drawing.Size(62, 18);
+            this.lbl_n1.TabIndex = 3;
+            this.lbl_n1.Text = "NOME[]";
+            // 
+            // lbl_n2
+            // 
+            this.lbl_n2.AutoSize = true;
+            this.lbl_n2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_n2.Location = new System.Drawing.Point(217, 9);
+            this.lbl_n2.Name = "lbl_n2";
+            this.lbl_n2.Size = new System.Drawing.Size(84, 18);
+            this.lbl_n2.TabIndex = 4;
+            this.lbl_n2.Text = "NUMERO[]";
+            // 
+            // lbl_n3
+            // 
+            this.lbl_n3.AutoSize = true;
+            this.lbl_n3.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_n3.Location = new System.Drawing.Point(407, 9);
+            this.lbl_n3.Name = "lbl_n3";
+            this.lbl_n3.Size = new System.Drawing.Size(71, 18);
+            this.lbl_n3.TabIndex = 5;
+            this.lbl_n3.Text = "CONTO[]";
+            // 
+            // btn_n1
+            // 
+            this.btn_n1.Location = new System.Drawing.Point(12, 196);
+            this.btn_n1.Name = "btn_n1";
+            this.btn_n1.Size = new System.Drawing.Size(75, 46);
+            this.btn_n1.TabIndex = 6;
+            this.btn_n1.Text = "1";
+            this.btn_n1.UseVisualStyleBackColor = true;
+            this.btn_n1.Click += new System.EventHandler(this.btn_n1_Click);
+            // 
+            // btn_n2
+            // 
+            this.btn_n2.Location = new System.Drawing.Point(93, 196);
+            this.btn_n2.Name = "btn_n2";
+            this.btn_n2.Size = new System.Drawing.Size(75, 46);
+            this.btn_n2.TabIndex = 7;
+            this.btn_n2.Text = "2";
+            this.btn_n2.UseVisualStyleBackColor = true;
+            // 
+            // btn_n3
+            // 
+            this.btn_n3.Location = new System.Drawing.Point(174, 196);
+            this.btn_n3.Name = "btn_n3";
+            this.btn_n3.Size = new System.Drawing.Size(75, 46);
+            this.btn_n3.TabIndex = 8;
+            this.btn_n3.Text = "3";
+            this.btn_n3.UseVisualStyleBackColor = true;
+            // 
+            // btn_n4
+            // 
+            this.btn_n4.Location = new System.Drawing.Point(267, 196);
+            this.btn_n4.Name = "btn_n4";
+            this.btn_n4.Size = new System.Drawing.Size(75, 46);
+            this.btn_n4.TabIndex = 9;
+            this.btn_n4.Text = "4";
+            this.btn_n4.UseVisualStyleBackColor = true;
+            // 
+            // btn_n5
+            // 
+            this.btn_n5.Location = new System.Drawing.Point(348, 196);
+            this.btn_n5.Name = "btn_n5";
+            this.btn_n5.Size = new System.Drawing.Size(75, 46);
+            this.btn_n5.TabIndex = 10;
+            this.btn_n5.Text = "5";
+            this.btn_n5.UseVisualStyleBackColor = true;
+            // 
+            // btn_n6
+            // 
+            this.btn_n6.Location = new System.Drawing.Point(429, 196);
+            this.btn_n6.Name = "btn_n6";
+            this.btn_n6.Size = new System.Drawing.Size(75, 46);
+            this.btn_n6.TabIndex = 11;
+            this.btn_n6.Text = "6";
+            this.btn_n6.UseVisualStyleBackColor = true;
+            // 
+            // listBox4
+            // 
+            this.listBox4.FormattingEnabled = true;
+            this.listBox4.Items.AddRange(new object[] {
+            "                                 LEGENDA BOTTONI:",
+            "<1>=visualizzare nome e il suo saldo",
+            "<2>=visualizzare numero del conto e saldo",
+            "<3>=Visualizzare nome deI conto in rosso",
+            "<4>=Visualizzare nome di chi ha il saldo massimo",
+            "<5>=Visualizzare la media dei saldi",
+            "<6>=Visualizzare cognomi crescenti in base al saldo del conto"});
+            this.listBox4.Location = new System.Drawing.Point(540, 39);
+            this.listBox4.Name = "listBox4";
+            this.listBox4.Size = new System.Drawing.Size(318, 95);
+            this.listBox4.TabIndex = 13;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(870, 462);
+            this.Controls.Add(this.listBox4);
+            this.Controls.Add(this.btn_n6);
+            this.Controls.Add(this.btn_n5);
+            this.Controls.Add(this.btn_n4);
+            this.Controls.Add(this.btn_n3);
+            this.Controls.Add(this.btn_n2);
+            this.Controls.Add(this.btn_n1);
+            this.Controls.Add(this.lbl_n3);
+            this.Controls.Add(this.lbl_n2);
+            this.Controls.Add(this.lbl_n1);
+            this.Controls.Add(this.listBox3);
+            this.Controls.Add(this.listBox2);
+            this.Controls.Add(this.listBox1);
+            this.Name = "Form1";
             this.Text = "Form1";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
+
+        private System.Windows.Forms.ListBox listBox1;
+        private System.Windows.Forms.ListBox listBox2;
+        private System.Windows.Forms.ListBox listBox3;
+        private System.Windows.Forms.Label lbl_n1;
+        private System.Windows.Forms.Label lbl_n2;
+        private System.Windows.Forms.Label lbl_n3;
+        private System.Windows.Forms.Button btn_n1;
+        private System.Windows.Forms.Button btn_n2;
+        private System.Windows.Forms.Button btn_n3;
+        private System.Windows.Forms.Button btn_n4;
+        private System.Windows.Forms.Button btn_n5;
+        private System.Windows.Forms.Button btn_n6;
+        private System.Windows.Forms.ListBox listBox4;
     }
 }
 
