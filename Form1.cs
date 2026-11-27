@@ -18,11 +18,9 @@ namespace Progetto_conto_corrente
         public Form1()
         {
             InitializeComponent();
-        }   
-        private void btn_n1_Click(object sender, EventArgs e)
-        {
-            int nconto;
-            string[] nome = {"Rossi Mario",
+
+        }
+        string[] nome = {"Rossi Mario",
                              "Bianchi Luigi",
                              "Belli Giulia",
                              "Dotti Fabio",
@@ -30,7 +28,7 @@ namespace Progetto_conto_corrente
                              "Zeri Giulio",
                              "Botti Maria"
             };
-            int[] numero = {11264,
+        int[] numero = {11264,
                             99780,
                             00342,
                             03419,
@@ -38,7 +36,7 @@ namespace Progetto_conto_corrente
                             09887,
                             02341
             };
-            int[] saldo = {11534,
+        int[] saldo = {11534,
                            -2345,
                            3451,
                            127,
@@ -46,6 +44,11 @@ namespace Progetto_conto_corrente
                            -13,
                            3452
             };
+
+         
+
+private void btn_n1_Click(object sender, EventArgs e)
+        {
             listBox1.Items.Clear();
             listBox2.Items.Clear();
             listBox3.Items.Clear();
@@ -54,9 +57,18 @@ namespace Progetto_conto_corrente
                 listBox1.Items.Add(nome[i]);
                 listBox2.Items.Add(numero[i].ToString("D5"));
                 listBox3.Items.Add(saldo[i]);
+                if (textBox1.Text == numero[i].ToString())
+                {
+                    MessageBox.Show("Il nome del conto:" + nome[i] + " Il saldo è:" + saldo[i]);
+                }
             }
-            Console.Write("Inserisci il numero del conto");
-            nconto = Convert.ToInt32(txt.Text);
+            
+            
+            
+
+
         }
+
+      
     }
 }

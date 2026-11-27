@@ -41,6 +41,8 @@
             this.btn_n5 = new System.Windows.Forms.Button();
             this.btn_n6 = new System.Windows.Forms.Button();
             this.listBox4 = new System.Windows.Forms.ListBox();
+            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // listBox1
@@ -93,9 +95,9 @@
             this.lbl_n3.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_n3.Location = new System.Drawing.Point(407, 9);
             this.lbl_n3.Name = "lbl_n3";
-            this.lbl_n3.Size = new System.Drawing.Size(71, 18);
+            this.lbl_n3.Size = new System.Drawing.Size(66, 18);
             this.lbl_n3.TabIndex = 5;
-            this.lbl_n3.Text = "CONTO[]";
+            this.lbl_n3.Text = "SALDO[]";
             // 
             // btn_n1
             // 
@@ -109,7 +111,7 @@
             // 
             // btn_n2
             // 
-            this.btn_n2.Location = new System.Drawing.Point(93, 196);
+            this.btn_n2.Location = new System.Drawing.Point(110, 196);
             this.btn_n2.Name = "btn_n2";
             this.btn_n2.Size = new System.Drawing.Size(75, 46);
             this.btn_n2.TabIndex = 7;
@@ -118,7 +120,7 @@
             // 
             // btn_n3
             // 
-            this.btn_n3.Location = new System.Drawing.Point(174, 196);
+            this.btn_n3.Location = new System.Drawing.Point(208, 196);
             this.btn_n3.Name = "btn_n3";
             this.btn_n3.Size = new System.Drawing.Size(75, 46);
             this.btn_n3.TabIndex = 8;
@@ -127,7 +129,7 @@
             // 
             // btn_n4
             // 
-            this.btn_n4.Location = new System.Drawing.Point(267, 196);
+            this.btn_n4.Location = new System.Drawing.Point(308, 196);
             this.btn_n4.Name = "btn_n4";
             this.btn_n4.Size = new System.Drawing.Size(75, 46);
             this.btn_n4.TabIndex = 9;
@@ -136,7 +138,7 @@
             // 
             // btn_n5
             // 
-            this.btn_n5.Location = new System.Drawing.Point(348, 196);
+            this.btn_n5.Location = new System.Drawing.Point(410, 196);
             this.btn_n5.Name = "btn_n5";
             this.btn_n5.Size = new System.Drawing.Size(75, 46);
             this.btn_n5.TabIndex = 10;
@@ -145,7 +147,7 @@
             // 
             // btn_n6
             // 
-            this.btn_n6.Location = new System.Drawing.Point(429, 196);
+            this.btn_n6.Location = new System.Drawing.Point(509, 196);
             this.btn_n6.Name = "btn_n6";
             this.btn_n6.Size = new System.Drawing.Size(75, 46);
             this.btn_n6.TabIndex = 11;
@@ -157,9 +159,9 @@
             this.listBox4.FormattingEnabled = true;
             this.listBox4.Items.AddRange(new object[] {
             "                                 LEGENDA BOTTONI:",
-            "<1>=visualizzare nome e il suo saldo",
-            "<2>=visualizzare numero del conto e saldo",
-            "<3>=Visualizzare nome deI conto in rosso",
+            "<1>=visualizzare nome e il saldo dato il numero del conto",
+            "<2>=visualizzare numero del conto e saldo dato il nome",
+            "<3>=Visualizzare nome di chi ha il conto in rosso",
             "<4>=Visualizzare nome di chi ha il saldo massimo",
             "<5>=Visualizzare la media dei saldi",
             "<6>=Visualizzare cognomi crescenti in base al saldo del conto"});
@@ -168,11 +170,30 @@
             this.listBox4.Size = new System.Drawing.Size(318, 95);
             this.listBox4.TabIndex = 13;
             // 
+            // textBox1
+            // 
+            this.textBox1.Location = new System.Drawing.Point(12, 261);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(75, 20);
+            this.textBox1.TabIndex = 14;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(5, 245);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(94, 13);
+            this.label1.TabIndex = 15;
+            this.label1.Text = "Numero del conto:";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(870, 462);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.textBox1);
             this.Controls.Add(this.listBox4);
             this.Controls.Add(this.btn_n6);
             this.Controls.Add(this.btn_n5);
@@ -208,6 +229,8 @@
         private System.Windows.Forms.Button btn_n5;
         private System.Windows.Forms.Button btn_n6;
         private System.Windows.Forms.ListBox listBox4;
+        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Label label1;
     }
 }
 
