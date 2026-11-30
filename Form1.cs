@@ -45,9 +45,35 @@ namespace Progetto_conto_corrente
                            3452
             };
 
-         
 
-private void btn_n1_Click(object sender, EventArgs e)
+
+        private void btn_n1_Click(object sender, EventArgs e)
+        {
+
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (textBox1.Text == numero[i].ToString())
+                {
+                    MessageBox.Show("Il nome del conto: " + nome[i] + "\nIl saldo è: " + saldo[i]);
+                    return;
+                }
+                else
+                {
+                    MessageBox.Show("Conto inesistente");
+                    break;
+                }
+
+
+            }
+
+
+
+
+
+            
+        }
+
+        private void button2_Click(object sender, EventArgs e)
         {
             listBox1.Items.Clear();
             listBox2.Items.Clear();
@@ -57,18 +83,29 @@ private void btn_n1_Click(object sender, EventArgs e)
                 listBox1.Items.Add(nome[i]);
                 listBox2.Items.Add(numero[i].ToString("D5"));
                 listBox3.Items.Add(saldo[i]);
-                if (textBox1.Text == numero[i].ToString())
-                {
-                    MessageBox.Show("Il nome del conto:" + nome[i] + " Il saldo è:" + saldo[i]);
-                }
+               
             }
-            
-            
-            
-
-
         }
 
-      
+        private void btn_n2_Click(object sender, EventArgs e)
+        {
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (textBox2.Text == nome[i].ToString())
+                {
+                    MessageBox.Show("Il numero del conto: " + numero[i] + "\nIl saldo è: " + saldo[i]);
+                    return;
+                }
+            
+                /*
+                else
+                {
+                    MessageBox.Show("Conto inesistente");
+                    break;
+                }
+                */
+
+            }
+        }
     }
 }
