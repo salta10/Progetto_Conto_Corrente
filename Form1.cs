@@ -44,34 +44,8 @@ namespace Progetto_conto_corrente
                            -13,
                            3452
             };
+        
 
-
-
-        private void btn_n1_Click(object sender, EventArgs e)
-        {
-
-            for (int i = 0; i < nome.Length; i++)
-            {
-                if (textBox1.Text == numero[i].ToString())
-                {
-                    MessageBox.Show("Il nome del conto: " + nome[i] + "\nIl saldo è: " + saldo[i]);
-                    return;
-                }
-                else
-                {
-                    MessageBox.Show("Conto inesistente");
-                    break;
-                }
-
-
-            }
-
-
-
-
-
-            
-        }
 
         private void button2_Click(object sender, EventArgs e)
         {
@@ -86,6 +60,26 @@ namespace Progetto_conto_corrente
                
             }
         }
+        private void btn_n1_Click(object sender, EventArgs e)
+        {
+
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (textBox1.Text == numero[i].ToString())
+                {
+                    MessageBox.Show("Il nome del conto: " + nome[i] + "\nIl saldo è: " + saldo[i]);
+                    return;
+                }
+            }
+            if (textBox1.Text == "")
+            {
+                MessageBox.Show("Inserire il numero del conto", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else
+            {
+                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
 
         private void btn_n2_Click(object sender, EventArgs e)
         {
@@ -96,16 +90,85 @@ namespace Progetto_conto_corrente
                     MessageBox.Show("Il numero del conto: " + numero[i] + "\nIl saldo è: " + saldo[i]);
                     return;
                 }
-            
-                /*
-                else
-                {
-                    MessageBox.Show("Conto inesistente");
-                    break;
-                }
-                */
-
+            }
+            if (textBox2.Text == "")
+            {
+                MessageBox.Show("Inserire un nome", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else 
+            {
+                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
+
+        private void btn_n3_Click(object sender, EventArgs e)
+        {
+            bool trovato = false;
+
+
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (textBox3.Text == saldo[i].ToString() && saldo[i] < 0)
+                {
+                    MessageBox.Show("Il nome del conto in rosso: " + nome[i]);
+                    return;
+                }
+            }
+            if (textBox3.Text == "")
+            {
+                MessageBox.Show("Inserire un saldo", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else
+            {      
+                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+
+
+        private void btn_n4_Click(object sender, EventArgs e)
+        {
+            int posMax = 0;
+
+            for (int i = 1; i < saldo.Length; i++)
+            {
+                if (saldo[i] > saldo[posMax])
+                {
+                    posMax = i;
+                }
+            }
+
+            MessageBox.Show("Il nome con il saldo massimo è: " + nome[posMax]);
+        }
+
+
+        private void btn_n5_Click(object sender, EventArgs e)
+        {
+            int somma = 0;
+
+            for (int i = 0; i < saldo.Length; i++)
+            {
+                somma += saldo[i];
+            }
+
+            int media = somma / saldo.Length;
+
+            MessageBox.Show("La media dei saldi è: " + media + "€");
+        }
+
+        private void btn_n6_Click(object sender, EventArgs e)
+        {
+            if (textBox3.Text == "")
+            {
+                MessageBox.Show("Inserire un saldo", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else
+
+                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
     }
+    
+    
+    
+    
 }
