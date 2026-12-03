@@ -44,7 +44,7 @@ namespace Progetto_conto_corrente
                            -13,
                            3452
             };
-        
+
 
 
         private void button2_Click(object sender, EventArgs e)
@@ -57,7 +57,7 @@ namespace Progetto_conto_corrente
                 listBox1.Items.Add(nome[i]);
                 listBox2.Items.Add(numero[i].ToString("D5"));
                 listBox3.Items.Add(saldo[i]);
-               
+
             }
         }
         private void btn_n1_Click(object sender, EventArgs e)
@@ -95,9 +95,9 @@ namespace Progetto_conto_corrente
             {
                 MessageBox.Show("Inserire un nome", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
-            else 
+            else
             {
-                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Nome inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -119,8 +119,8 @@ namespace Progetto_conto_corrente
                 MessageBox.Show("Inserire un saldo", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
             else
-            {      
-                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            {
+                MessageBox.Show("Saldo inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -158,14 +158,53 @@ namespace Progetto_conto_corrente
 
         private void btn_n6_Click(object sender, EventArgs e)
         {
-            if (textBox3.Text == "")
+            if (textBox6.Text == "")
             {
                 MessageBox.Show("Inserire un saldo", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
             }
-            else
 
-                MessageBox.Show("Conto inesistente", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+
+
+            int limite = int.Parse(textBox6.Text);
+
+            for (int i = 0; i < saldo.Length - 1; i++)
+            {
+                for (int j = 0; j < saldo.Length - 1; j++)
+                {
+                    if (saldo[j] > saldo[j + 1])
+                    {
+                        int temps = saldo[j];
+                        saldo[j] = saldo[j + 1];
+                        saldo[j + 1] = temps;
+
+                        string tempn = nome[j];
+                        nome[j] = nome[j + 1];
+                        nome[j + 1] = tempn;
+
+                        int tempnum = numero[j];
+                        numero[j] = numero[j + 1];
+                        numero[j + 1] = tempnum;
+                    }
+                }
+            }
+
+            string risultato = "";
+            for (int i = 0; i < saldo.Length; i++)
+            {
+                if (saldo[i] > limite)
+                {
+                    risultato += nome[i] + " (" + saldo[i] + ")\n";
+                }
+            }
+
+            MessageBox.Show(risultato);
+
+
         }
+    
+        
     }
     
     
