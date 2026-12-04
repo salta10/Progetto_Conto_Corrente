@@ -46,11 +46,7 @@
             this.button2 = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // listBox1
@@ -165,7 +161,7 @@
             this.btn_n6.TabIndex = 11;
             this.btn_n6.Text = "6";
             this.btn_n6.UseVisualStyleBackColor = true;
-            this.btn_n6.Click += new System.EventHandler(this.btn_n6_Click);
+           
             // 
             // listBox4
             // 
@@ -174,13 +170,13 @@
             "                                 LEGENDA BOTTONI:",
             "<1>=visualizzare nome e il saldo dato il numero del conto",
             "<2>=visualizzare numero del conto e saldo dato il nome",
-            "<3>=Visualizzare nome di chi ha il conto in rosso dato il saldo",
+            "<3>=Visualizzare nome di chi ha il conto in rosso ",
             "<4>=Visualizzare nome di chi ha il saldo massimo",
             "<5>=Visualizzare la media dei saldi",
             "<6>=Visualizzare cognomi crescenti in base al saldo del conto"});
             this.listBox4.Location = new System.Drawing.Point(540, 39);
             this.listBox4.Name = "listBox4";
-            this.listBox4.Size = new System.Drawing.Size(318, 95);
+            this.listBox4.Size = new System.Drawing.Size(300, 95);
             this.listBox4.TabIndex = 13;
             // 
             // textBox1
@@ -226,29 +222,6 @@
             this.textBox2.Size = new System.Drawing.Size(75, 20);
             this.textBox2.TabIndex = 19;
             // 
-            // textBox3
-            // 
-            this.textBox3.Location = new System.Drawing.Point(208, 261);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(75, 20);
-            this.textBox3.TabIndex = 20;
-            // 
-            // textBox6
-            // 
-            this.textBox6.Location = new System.Drawing.Point(509, 261);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(75, 20);
-            this.textBox6.TabIndex = 23;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(205, 245);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(84, 13);
-            this.label3.TabIndex = 24;
-            this.label3.Text = "Saldo del conto:";
-            // 
             // label4
             // 
             this.label4.AutoSize = true;
@@ -257,25 +230,12 @@
             this.label4.Size = new System.Drawing.Size(0, 13);
             this.label4.TabIndex = 25;
             // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(506, 245);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(84, 13);
-            this.label6.TabIndex = 27;
-            this.label6.Text = "Saldo del conto:";
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(870, 462);
-            this.Controls.Add(this.label6);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.textBox6);
-            this.Controls.Add(this.textBox3);
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.button2);
@@ -321,11 +281,7 @@
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label6;
     }
 }
 
